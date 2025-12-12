@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced Online Quiz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="quiz-container">
+        <h1>Advanced Quiz Challenge</h1>
+        <div id="quiz-header">
+            <span id="current-level">Level: 1</span> |
+            <span id="timer">Time: 60s</span>
+        </div>
+        
+        <div id="question-area">
+            <p id="question-text">Question goes here...</p>
+            <div id="options-container" class="options">
+                </div>
+            <button id="next-btn" disabled>Next Question</button>
+        </div>
+
+        <div id="score-area" class="hidden">
+            <h2>Quiz Complete!</h2>
+            <p id="final-score">Your Score: 0</p>
+            <p id="high-score">High Score: 0</p>
+            <button id="start-new-btn">Start New Quiz</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
